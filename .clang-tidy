@@ -1,0 +1,20 @@
+Checks:
+    modernize-*,
+    portability-*,
+    cppcoreguidelines-*,
+    -readability-magic-numbers,
+    -cppcoreguidelines-avoid-magic-numbers,
+    -cppcoreguidelines-owning-memory,
+    -cppcoreguidelines-pro-type-static-cast-downcast,
+    -cppcoreguidelines-non-private-member-variables-in-classes,
+    -cppcoreguidelines-special-member-functions,
+    -cppcoreguidelines-pro-type-reinterpret-cast,
+    -cppcoreguidelines-misleading-capture-default-by-value,
+    -cppcoreguidelines-macro-usage,
+    -cppcoreguidelines-pro-bounds-constant-array-index,
+    -cppcoreguidelines-pro-bounds-pointer-arithmetic,
+    -modernize-use-trailing-return-type,
+    -modernize-pass-by-value,
+    -modernize-use-nodiscard,
+    -modernize-use-ranges
+

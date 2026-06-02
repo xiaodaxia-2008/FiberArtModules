@@ -1,0 +1,7 @@
+{
+  "typeCheckingMode": "standard",
+  "reportArgumentType": "information",
+  "reportAssignmentType": "information",
+  "reportAttributeAccessIssue": "information",
+  "reportOptionalMemberAccess": "none",
+}
